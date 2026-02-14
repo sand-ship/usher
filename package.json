@@ -1,0 +1,35 @@
+{
+  "name": "hubspot-ps-implementation-agent",
+  "version": "1.0.0",
+  "description": "PS Implementation Agent for HubSpot - Takes messy business requirements and executes schema creation and workflow setup",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "check-sandbox": "tsx src/check-sandbox.ts",
+    "test-connection": "tsx src/test-connection.ts",
+    "example:basic": "tsx examples/basic-usage.ts",
+    "example:advanced": "tsx examples/advanced-usage.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "hubspot",
+    "crm",
+    "schema",
+    "custom-objects",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.16",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
